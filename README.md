@@ -303,8 +303,8 @@ A growing set of community-developed and maintained servers demonstrates various
 - **[AniList](https://github.com/yuna0x0/anilist-mcp)** - AniList MCP server for accessing AniList API data
 - **[AnkiConnect](https://github.com/spacholski1225/anki-connect-mcp)** - AnkiConnect MCP server for interacting with Anki via AnkiConnect.
 - **[any-chat-completions-mcp](https://github.com/pyroprompts/any-chat-completions-mcp)** - Chat with any other OpenAI SDK Compatible Chat Completions API, like Perplexity, Groq, xAI and more
+- **[Apify B2B Lead, GEO/SEO & RAG](https://github.com/yy3350008-lgtm/apify-b2b-rag-mcp-server)** - MCP server wrapping 5 specialized cloud tools for B2B lead & contact extraction, AI Search (GEO) & technical SEO auditing, docs/OpenAPI RAG Markdown chunking, Shopify SKU price/stock monitoring, and GitHub developer lead intelligence.
 - **[APISIX-MCP](https://github.com/api7/apisix-mcp)** - APISIX Model Context Protocol (MCP) server is used to bridge large language models (LLMs) with the APISIX Admin API, supporting querying and managing all resources in [Apache APISIX](https://github.com/apache/apisix).
-- **[Apify B2B Lead, GEO/SEO & RAG MCP](https://github.com/yy3350008-lgtm/apify-b2b-rag-mcp-server)** - Extract verified B2B emails/contacts, 36+ SaaS tech-stack signals, AI Search (GEO) & Technical SEO audits, OpenAPI/docs RAG Markdown chunks, Shopify SKU prices, and GitHub developer leads via stdio or remote SSE.
 - **[Apple Notes](https://github.com/RafalWilinski/mcp-apple-notes)** - Talk with your Apple Notes
 - **[Apple Shortcuts](https://github.com/recursechat/mcp-server-apple-shortcuts)** - An MCP Server Integration with Apple Shortcuts
 - **[AutoGen documentation](https://github.com/sykuang/mcp-autogen-doc)** - A Model Context Protocol (MCP) server that provides AI assistants with the ability to search and retrieve Microsoft AutoGen documentation.
